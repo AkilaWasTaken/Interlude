@@ -1,5 +1,5 @@
-<div align=center>
-    <img src="./.github/banner.png" alt="Interlude, your own menus on the pause screen for Paper and Folia" width="880">
+<div align="center">
+    <img src="./.github/thumbnail.png" alt="Interlude, your own menus on the pause screen for Paper and Folia" width="880" />
     <br /><br />
     <p>Your own menus on Minecraft's pause screen, from <a href="https://glacierlabs.dev">GlacierLabs</a>.</p>
     <p>
@@ -53,20 +53,20 @@ server doesn't have that command, and put your own links in `menus/links.yml`.
 
 ## Commands
 
-| Command | What it does |
-|---|---|
-| `/menu [name]` | Opens the server menu, or the one you name. Also `/servermenu` |
-| `/interlude help` | Lists the commands |
-| `/interlude open <menu> [player]` | Opens a menu for you or someone else |
-| `/interlude list` | Every loaded menu, with its buttons and fields |
-| `/interlude reload` | Reads the files again and names anything that's wrong in them |
+| Command | Aliases | Description |
+| --- | --- | --- |
+| `/menu [name]` | `servermenu` | Opens the server menu, or the one you name |
+| `/interlude help` | | Lists the commands |
+| `/interlude open <menu> [player]` | | Opens a menu for you or someone else |
+| `/interlude list` | | Every loaded menu, with its buttons and fields |
+| `/interlude reload` | | Reads the files again and names anything that's wrong in them |
 
 The name of `/menu` and its aliases are set in `settings.yml`.
 
 ## Permissions
 
 | Permission | Default | Allows |
-|---|---|---|
+| --- | --- | --- |
 | `interlude.members.menu` | everyone | `/menu` |
 | `interlude.manage.open` | op | `/interlude open` |
 | `interlude.manage.list` | op | `/interlude list` |
@@ -78,8 +78,8 @@ Menus and buttons can ask for any other permission you like.
 
 ## Configuration
 
-| File | What's in it |
-|---|---|
+| File | Contents |
+| --- | --- |
 | `settings.yml` | Language, the pause button, the quick key, the command, the join menu and the Discord webhook |
 | `menus/<name>.yml` | One menu each |
 | `lang/en/global.yml` | Every message. Copy the folder to translate it, and set `locale`. Missing lines stay English |
@@ -121,7 +121,7 @@ exit:
 ```
 
 | Menu setting | What it does |
-|---|---|
+| --- | --- |
 | `title` | The heading |
 | `permission` | Only players with it can open the menu |
 | `sound` | Played when the menu opens, such as `item.book.page_turn` |
@@ -134,7 +134,7 @@ exit:
 | `exit` | The button at the bottom, which Esc also presses. Closes the menu unless it has actions |
 
 | Button setting | What it does |
-|---|---|
+| --- | --- |
 | `text`, `hover` | What it says, and what it says when you point at it |
 | `icon` | An item or block texture, such as `item/book` or `block/ice`, or `head` for the player's face |
 | `width` | Its own width, when it should differ from `button-width` |
@@ -146,7 +146,7 @@ exit:
 | `actions` | What happens, from top to bottom |
 
 | Action | What it does |
-|---|---|
+| --- | --- |
 | `player: <command>` | The player runs a command, with their own permissions |
 | `console: <command>` | The console runs a command |
 | `message: <text>` | The player gets a chat message |
@@ -186,7 +186,7 @@ after you edit the menu, `always` on every join, or `off`. New servers start wit
 Give a menu `fields`, and use each field's `{name}` in an action. `menus/contact.yml` is a working example.
 
 | Type | Settings |
-|---|---|
+| --- | --- |
 | `text` | `max-length`, `lines`, `required`, `one-word` |
 | `choice` | `options`. The name on the left goes into the action |
 | `slider` | `min`, `max`, `step` |
@@ -210,7 +210,7 @@ The game learns about the pause button and the quick key when the server starts,
 
 If a datapack or another plugin adds its own pause button, the game gathers them behind one "Custom Options" button.
 
-## For developers
+## Developer API
 
 Compile against the plugin jar with `provided` scope, add Interlude to your plugin's dependencies, and ask the provider
 for the API:
@@ -223,7 +223,7 @@ InterludeProvider.getIfPresent()
 `getMenus()` and `getMenu(name)` say which menus are loaded and what's in them. Everything can be called from any thread.
 
 | Event | When |
-|---|---|
+| --- | --- |
 | `InterludeMenuOpenEvent` | Before the server opens a menu. Cancel it to keep the menu closed |
 | `InterludeButtonClickEvent` | After a click passed every check, before its actions run. Has the form's answers. Cancel it to stop the actions |
 
