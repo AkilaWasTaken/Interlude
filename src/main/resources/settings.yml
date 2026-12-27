@@ -1,0 +1,38 @@
+# Language folder to load messages from (lang/<locale>/). Anything missing
+# from a translation falls back to English.
+locale: en
+
+# Frosted Steel defaults in menus/ and lang/. Use &#RRGGBB to set text colors.
+# Primary #A0B4C8 · Secondary #647F9C · Highlight #E2E8F0 · Muted text #94A3B8
+
+# The button on the pause screen (Esc). The game reads it once, when the server
+# starts, so changes to this section or to the menu it opens show there after a restart.
+pause-button:
+  enabled: true
+  menu: home
+  text: "&#A0B4C8&l✦ &#E2E8F0&lꜱᴇʀᴠᴇʀ ᴍᴇɴᴜ"
+
+# The Quick Actions key, G unless the player changed it. Also needs a restart.
+quick-key:
+  enabled: true
+  menu: home
+
+# The command that opens a menu: /menu, or /menu <name>. The names need a restart.
+command:
+  name: menu
+  aliases: [ servermenu ]
+  menu: home
+
+# Opens a menu by itself when somebody joins.
+#   off       never
+#   first     on a player's first visit to the server
+#   changed   once per player, and again after you edit the menu. Good for news
+#   always    on every join
+join:
+  when: first
+  menu: welcome
+
+# Where "discord:" actions go. In Discord: channel settings, Integrations,
+# Webhooks, Copy URL. Anyone with this link can post there, so keep it private.
+discord:
+  webhook: ""

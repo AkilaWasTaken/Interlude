@@ -1,0 +1,23 @@
+title: "&#A0B4C8&l✦ ʟɪɴᴋꜱ"
+columns: 1
+button-width: 220
+
+body:
+  - "&#E2E8F0ᴛʜᴇ ɢᴀᴍᴇ ᴀꜱᴋꜱ ʏᴏᴜ ʙᴇꜰᴏʀᴇ ɪᴛ ᴏᴘᴇɴꜱ ᴀ ᴘᴀɢᴇ."
+
+buttons:
+  website:
+    text: "&#E2E8F0ᴡᴇʙꜱɪᴛᴇ"
+    hover: "&#94A3B8glacierlabs.dev"
+    icon: item/map
+    link: "https://glacierlabs.dev"
+  discord:
+    text: "&#E2E8F0ᴅɪꜱᴄᴏʀᴅ"
+    hover: "&#94A3B8ᴄʜᴀᴛ ᴡɪᴛʜ ᴇᴠᴇʀʏᴏɴᴇ ᴏᴜᴛꜱɪᴅᴇ ᴛʜᴇ ɢᴀᴍᴇ"
+    icon: item/bell
+    link: "https://discord.glacierlabs.dev"
+
+exit:
+  text: "&#E2E8F0ʙᴀᴄᴋ"
+  actions:
+    - "menu: home"

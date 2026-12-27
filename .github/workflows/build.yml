@@ -1,0 +1,34 @@
+name: Build
+
+on:
+  push:
+    branches: [ "main" ]
+    tags: [ "v*" ]
+  pull_request:
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+    - name: Set up JDK 21 (Amazon Corretto)
+      uses: actions/setup-java@v4
+      with:
+        java-version: '21'
+        distribution: 'corretto'
+        cache: maven
+    - name: Build and test
+      run: mvn -B clean verify
+    - name: Generate API docs
+      run: mvn -B javadoc:javadoc
+    - name: Upload plugin JAR
+      uses: actions/upload-artifact@v4
+      with:
+        name: Interlude
+        path: target/Interlude-*.jar
+        if-no-files-found: error

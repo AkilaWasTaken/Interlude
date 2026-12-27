@@ -1,0 +1,84 @@
+# Every file in this folder is a menu, and its file name is the menu's name.
+#
+# Text can use &#RRGGBB colors, <gradient:#A0B4C8:#E2E8F0>fades</gradient>, {player},
+# {online}, <head:{player}> for a face, and PlaceholderAPI placeholders. The pause screen shows everyone the same
+# copy, so it leaves out lines with placeholders, buttons with a permission and the
+# player list. /menu shows them.
+#
+# A menu can have:
+#   columns, button-width, body-width
+#   sound           played when the menu opens, such as item.book.page_turn
+#   escape          false means Esc doesn't close it, only a button does
+#   permission      only players with it can open the menu
+#
+# A button can have:
+#   text, hover     what it says, and what it says when you point at it
+#   icon            an item or block texture, such as item/book or block/ice,
+#                   or head for the player's own face
+#   width           its own width, when it should differ from button-width
+#   permission      only players with it see the button
+#   locked          shows this text to everyone else, instead of hiding the button
+#   confirm         a question to answer with yes or no first
+#   cooldown        seconds before the same player can use it again
+#   link            a website. The game asks the player before opening it
+#   actions         what happens, from top to bottom:
+#     player: spawn               the player runs a command
+#     console: give {player} cake the console runs a command
+#     message: Hello {player}     the player gets a chat message
+#     broadcast: Hi from {player} everyone gets a chat message
+#     staff: {player} needs help  staff with interlude.staff.messages get it
+#     discord: {player} says hi   goes to the webhook in settings.yml
+#     sound: block.note_block.bell
+#     server: lobby               sends the player to another proxy server
+#     menu: rules                 opens another menu, always the last action
+
+title: "<gradient:#A0B4C8:#E2E8F0><bold>✦ ꜱᴇʀᴠᴇʀ ᴍᴇɴᴜ</bold></gradient>"
+columns: 2
+button-width: 150
+sound: item.book.page_turn
+
+body:
+  - "<head:{player}> &#E2E8F0ᴡᴇʟᴄᴏᴍᴇ ʙᴀᴄᴋ, {player}"
+  - "&#E2E8F0ᴛᴀᴋᴇ ᴀ ʙʀᴇᴀᴛʜᴇʀ. ʏᴏᴜʀ ᴡᴏʀʟᴅ ᴡɪʟʟ ᴡᴀɪᴛ."
+
+buttons:
+  start:
+    text: "&#E2E8F0ɢᴇᴛᴛɪɴɢ ꜱᴛᴀʀᴛᴇᴅ"
+    hover: "&#94A3B8ʏᴏᴜʀ ꜰɪʀꜱᴛ ᴛᴇɴ ᴍɪɴᴜᴛᴇꜱ ʜᴇʀᴇ"
+    icon: item/spyglass
+    actions:
+      - "menu: start"
+  rules:
+    text: "&#E2E8F0ʀᴜʟᴇꜱ"
+    hover: "&#94A3B8ꜱʜᴏʀᴛ, ᴀɴᴅ ᴡᴏʀᴛʜ ᴀ ʀᴇᴀᴅ"
+    icon: item/writable_book
+    actions:
+      - "menu: rules"
+  online:
+    text: "&#E2E8F0ᴡʜᴏ'ꜱ ᴏɴʟɪɴᴇ"
+    hover: "&#94A3B8ᴘɪᴄᴋ ꜱᴏᴍᴇᴏɴᴇ ᴀɴᴅ ꜱᴇɴᴅ ᴛʜᴇᴍ ᴀ ɴᴏᴛᴇ"
+    icon: item/totem_of_undying
+    actions:
+      - "menu: players"
+  contact:
+    text: "&#E2E8F0ᴄᴏɴᴛᴀᴄᴛ ꜱᴛᴀꜰꜰ"
+    hover: "&#94A3B8ᴀꜱᴋ ꜱᴏᴍᴇᴛʜɪɴɢ ᴏʀ ᴛᴇʟʟ ᴜꜱ ᴡʜᴀᴛ ʙʀᴏᴋᴇ"
+    icon: item/feather
+    actions:
+      - "menu: contact"
+  links:
+    text: "&#E2E8F0ʟɪɴᴋꜱ"
+    hover: "&#94A3B8ᴡᴇʙꜱɪᴛᴇ ᴀɴᴅ ᴅɪꜱᴄᴏʀᴅ"
+    icon: item/name_tag
+    actions:
+      - "menu: links"
+  spawn:
+    text: "&#E2E8F0ꜱᴘᴀᴡɴ"
+    hover: "&#A0B4C8ᴄʟɪᴄᴋ &#647F9C» &#94A3B8ʀᴜɴꜱ /spawn"
+    icon: item/ender_pearl
+    confirm: "&#E2E8F0ʟᴇᴀᴠᴇ ᴛʜɪꜱ ꜱᴘᴏᴛ ᴀɴᴅ ɢᴏ ᴛᴏ ꜱᴘᴀᴡɴ?"
+    actions:
+      - "player: spawn"
+
+exit:
+  text: "&#E2E8F0ʙᴀᴄᴋ ᴛᴏ ᴛʜᴇ ɢᴀᴍᴇ"

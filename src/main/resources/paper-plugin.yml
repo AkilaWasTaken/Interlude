@@ -1,0 +1,40 @@
+name: Interlude
+version: '${project.version}'
+main: dev.glacierlabs.interlude.Interlude
+bootstrapper: dev.glacierlabs.interlude.InterludeBootstrap
+description: Your own menus on the pause screen
+authors: [Akila]
+website: https://glacierlabs.dev
+api-version: '1.21.11'
+folia-supported: true
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+      join-classpath: true
+permissions:
+  interlude.admin:
+    description: Grants every Interlude permission.
+    default: op
+    children:
+      interlude.members.menu: true
+      interlude.manage.open: true
+      interlude.manage.list: true
+      interlude.manage.reload: true
+      interlude.staff.messages: true
+  interlude.members.menu:
+    description: Allows opening menus with the command.
+    default: true
+  interlude.manage.open:
+    description: Allows opening a menu for another player.
+    default: op
+  interlude.manage.list:
+    description: Allows listing every menu.
+    default: op
+  interlude.manage.reload:
+    description: Allows reloading settings, language files and menus.
+    default: op
+  interlude.staff.messages:
+    description: Receives what buttons send with "staff:".
+    default: op

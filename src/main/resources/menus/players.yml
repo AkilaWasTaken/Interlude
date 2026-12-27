@@ -1,0 +1,30 @@
+# The players section is one button, repeated for everyone else online. {target} is
+# the player on that button. Hidden players are left out if your vanish plugin hides
+# them from the viewer.
+
+title: "&#A0B4C8&l✦ ᴡʜᴏ'ꜱ ᴏɴʟɪɴᴇ"
+columns: 3
+button-width: 110
+sound: item.book.page_turn
+
+body:
+  - "&#E2E8F0ᴡʀɪᴛᴇ ᴀ ɴᴏᴛᴇ, ᴛʜᴇɴ ᴘɪᴄᴋ ᴡʜᴏ ɢᴇᴛꜱ ɪᴛ."
+
+fields:
+  note:
+    type: text
+    label: "&#E2E8F0ʏᴏᴜʀ ɴᴏᴛᴇ"
+    max-length: 100
+
+players:
+  text: "&#E2E8F0{target}"
+  hover: "&#A0B4C8ᴄʟɪᴄᴋ &#647F9C» &#94A3B8ꜱᴇɴᴅ ʏᴏᴜʀ ɴᴏᴛᴇ ᴛᴏ &#E2E8F0{target}"
+  icon: head
+  cooldown: 3
+  actions:
+    - "player: msg {target} {note}"
+
+exit:
+  text: "&#E2E8F0ʙᴀᴄᴋ"
+  actions:
+    - "menu: home"

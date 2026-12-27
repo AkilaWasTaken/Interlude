@@ -1,0 +1,37 @@
+messages:
+  no-permission: "&#E2E8F0&l✖ &#E2E8F0ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴅᴏ ᴛʜᴀᴛ."
+  must-be-player: "&#E2E8F0&l✖ &#A0B4C8ᴏɴʟʏ ᴘʟᴀʏᴇʀꜱ ᴄᴀɴ ʀᴜɴ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ."
+  unknown-menu: "&#E2E8F0&l✖ &#A0B4C8ɴᴏ ᴍᴇɴᴜ ɪꜱ ᴄᴀʟʟᴇᴅ &#E2E8F0{menu}&#A0B4C8."
+  opened: "&#A0B4C8&l✔ &#94A3B8ᴏᴘᴇɴᴇᴅ &#E2E8F0{menu} &#94A3B8ꜰᴏʀ &#E2E8F0{player}&#94A3B8."
+  cooldown: "&#A0B4C8&l◷ &#E2E8F0ᴡᴀɪᴛ &#E2E8F0{seconds}s &#E2E8F0ʙᴇꜰᴏʀᴇ ᴜꜱɪɴɢ ᴛʜɪꜱ ᴀɢᴀɪɴ."
+  changed: "&#E2E8F0&l⚠ &#E2E8F0ᴛʜɪꜱ ᴍᴇɴᴜ ʜᴀꜱ ᴄʜᴀɴɢᴇᴅ. ʜᴇʀᴇ'ꜱ ᴛʜᴇ ɴᴇᴡ ᴏɴᴇ."
+  player-left: "&#E2E8F0&l✖ &#E2E8F0ᴛʜᴀᴛ ᴘʟᴀʏᴇʀ ᴊᴜꜱᴛ ʟᴇꜰᴛ."
+  # The bottom button of a menu that has no exit text of its own.
+  close: "&#E2E8F0ᴄʟᴏꜱᴇ"
+
+  # The two buttons under a question from confirm:
+  confirm:
+    accept: "&#A0B4C8&l✔ &#E2E8F0ʏᴇꜱ"
+    cancel: "&#E2E8F0ɴᴏ, ɢᴏ ʙᴀᴄᴋ"
+
+  form:
+    required: "&#E2E8F0&l✖ &#E2E8F0ꜰɪʟʟ ɪɴ &#E2E8F0{field}&#E2E8F0 ꜰɪʀꜱᴛ."
+    one-word: "&#E2E8F0&l✖ &#E2E8F0{field} &#E2E8F0ʜᴀꜱ ᴛᴏ ʙᴇ ᴀ ꜱɪɴɢʟᴇ ᴡᴏʀᴅ."
+    invalid: "&#E2E8F0&l✖ &#E2E8F0ᴄʜᴇᴄᴋ &#E2E8F0{field}&#E2E8F0 ᴀɴᴅ ᴛʀʏ ᴀɢᴀɪɴ."
+
+  help:
+    header: "&#A0B4C8&l✦ ɪɴᴛᴇʀʟᴜᴅᴇ &#647F9C» &#E2E8F0ʜᴇʟᴘ"
+    menu: "&#647F9C • &#E2E8F0/{command} [menu] &#647F9C» &#94A3B8ᴏᴘᴇɴ ᴀ ᴍᴇɴᴜ"
+    open: "&#647F9C • &#E2E8F0/interlude open <menu> [player] &#647F9C» &#94A3B8ᴏᴘᴇɴ ᴀ ᴍᴇɴᴜ ꜰᴏʀ ꜱᴏᴍᴇᴏɴᴇ"
+    list: "&#647F9C • &#E2E8F0/interlude list &#647F9C» &#94A3B8ꜱᴇᴇ ᴇᴠᴇʀʏ ᴍᴇɴᴜ"
+    reload: "&#647F9C • &#E2E8F0/interlude reload &#647F9C» &#94A3B8ʀᴇᴀᴅ ᴛʜᴇ ꜰɪʟᴇꜱ ᴀɢᴀɪɴ"
+
+  list:
+    header: "&#A0B4C8&l✦ ɪɴᴛᴇʀʟᴜᴅᴇ &#647F9C» &#E2E8F0{count} &#94A3B8ᴍᴇɴᴜꜱ"
+    menu: "&#647F9C▪ &#E2E8F0{menu} &#647F9C» &#94A3B8ʙᴜᴛᴛᴏɴꜱ &#E2E8F0{buttons} &#647F9C| &#94A3B8ꜰɪᴇʟᴅꜱ &#E2E8F0{fields}"
+
+  reload:
+    done: "&#A0B4C8&l✔ &#94A3B8ʀᴇʟᴏᴀᴅᴇᴅ &#E2E8F0{count} &#94A3B8ᴍᴇɴᴜꜱ."
+    problem: "&#E2E8F0&l⚠ &#A0B4C8{problem}"
+    restart: "&#647F9C▪ &#94A3B8ᴛʜᴇ ᴘᴀᴜꜱᴇ ʙᴜᴛᴛᴏɴ ᴀɴᴅ ᴛʜᴇ ǫᴜɪᴄᴋ ᴋᴇʏ ᴜᴘᴅᴀᴛᴇ ᴀꜰᴛᴇʀ ᴀ ʀᴇꜱᴛᴀʀᴛ."
+    failed: "&#E2E8F0&l✖ &#A0B4C8ᴄᴏᴜʟᴅɴ'ᴛ ʀᴇᴀᴅ ᴛʜᴇ ꜰɪʟᴇꜱ, ꜱᴏ ɴᴏᴛʜɪɴɢ ᴄʜᴀɴɢᴇᴅ. ᴄʜᴇᴄᴋ ᴛʜᴇ ᴄᴏɴꜱᴏʟᴇ."

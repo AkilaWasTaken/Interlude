@@ -1,0 +1,58 @@
+# A form. What the player fills in goes where its {name} is in the actions.
+#
+# Field types:
+#   text     max-length, lines (more than 1 makes a bigger box), required,
+#            one-word (no spaces and no @, for names in commands)
+#   choice   options. The name on the left goes into the action
+#   slider   min, max, step
+#   toggle   checked and unchecked are the words that go into the action
+# Each can have a label and an initial value.
+
+title: "&#A0B4C8&l✦ ᴄᴏɴᴛᴀᴄᴛ ꜱᴛᴀꜰꜰ"
+columns: 1
+button-width: 220
+
+fields:
+  topic:
+    type: choice
+    label: "&#E2E8F0ᴀʙᴏᴜᴛ"
+    options:
+      question: "&#E2E8F0ᴀ ǫᴜᴇꜱᴛɪᴏɴ"
+      bug: "&#E2E8F0ꜱᴏᴍᴇᴛʜɪɴɢ ʙʀᴏᴋᴇɴ"
+      idea: "&#E2E8F0ᴀɴ ɪᴅᴇᴀ"
+  urgency:
+    type: slider
+    label: "&#E2E8F0ᴜʀɢᴇɴᴄʏ"
+    min: 1
+    max: 5
+    step: 1
+    initial: 2
+  details:
+    type: text
+    label: "&#E2E8F0ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇ"
+    max-length: 200
+    lines: 4
+  reply:
+    type: toggle
+    label: "&#E2E8F0ɪ'ᴅ ʟɪᴋᴇ ᴀɴ ᴀɴꜱᴡᴇʀ"
+    initial: true
+    checked: "ᴡᴀɴᴛꜱ ᴀɴ ᴀɴꜱᴡᴇʀ"
+    unchecked: "ɴᴏ ᴀɴꜱᴡᴇʀ ɴᴇᴇᴅᴇᴅ"
+
+buttons:
+  send:
+    text: "&#E2E8F0ꜱᴇɴᴅ"
+    hover: "&#94A3B8ɢᴏᴇꜱ ᴛᴏ ᴛʜᴇ ꜱᴛᴀꜰꜰ ᴡʜᴏ ᴀʀᴇ ᴏɴʟɪɴᴇ"
+    icon: item/feather
+    cooldown: 60
+    actions:
+      - "staff: &#A0B4C8&l✦ ᴄᴏɴᴛᴀᴄᴛ &#647F9C» &#E2E8F0{player} &#647F9C| &#94A3B8{topic} &#647F9C| &#94A3B8ᴜʀɢᴇɴᴄʏ &#E2E8F0{urgency} &#647F9C| &#94A3B8{reply}"
+      - "staff: &#647F9C▪ &#E2E8F0{details}"
+      - "discord: **{player}** | {topic} | urgency {urgency} | {reply}: {details}"
+      - "sound: entity.experience_orb.pickup"
+      - "message: &#A0B4C8&l✔ &#94A3B8ꜱᴇɴᴛ. ᴛʜᴀɴᴋꜱ ꜰᴏʀ ᴛᴇʟʟɪɴɢ ᴜꜱ."
+
+exit:
+  text: "&#E2E8F0ʙᴀᴄᴋ"
+  actions:
+    - "menu: home"

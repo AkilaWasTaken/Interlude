@@ -1,0 +1,26 @@
+# Opens by itself on a player's first visit. See join in settings.yml.
+
+title: "<gradient:#A0B4C8:#E2E8F0><bold>✦ ᴡᴇʟᴄᴏᴍᴇ</bold></gradient>"
+columns: 2
+button-width: 150
+sound: block.amethyst_block.chime
+escape: false
+
+body:
+  - "<head:{player}> &#E2E8F0ɢᴏᴏᴅ ᴛᴏ ʜᴀᴠᴇ ʏᴏᴜ ʜᴇʀᴇ, {player}"
+  - "&#E2E8F0ᴘʀᴇꜱꜱ <key:key.quickActions> ᴏʀ ᴇꜱᴄ ᴡʜᴇɴᴇᴠᴇʀ ʏᴏᴜ ɴᴇᴇᴅ ᴛʜɪꜱ ᴍᴇɴᴜ ᴀɢᴀɪɴ."
+
+buttons:
+  start:
+    text: "&#E2E8F0ꜱʜᴏᴡ ᴍᴇ ᴀʀᴏᴜɴᴅ"
+    icon: item/spyglass
+    actions:
+      - "menu: start"
+  rules:
+    text: "&#E2E8F0ʀᴇᴀᴅ ᴛʜᴇ ʀᴜʟᴇꜱ"
+    icon: item/writable_book
+    actions:
+      - "menu: rules"
+
+exit:
+  text: "&#E2E8F0ʟᴇᴛ ᴍᴇ ᴘʟᴀʏ"
