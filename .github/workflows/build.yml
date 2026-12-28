@@ -32,3 +32,49 @@ jobs:
         name: Interlude
         path: target/Interlude-*.jar
         if-no-files-found: error
+
+  release:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: release
+
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+    - uses: actions/download-artifact@v4
+      with:
+        name: ${{ github.event.repository.name }}
+        path: jar
+    - name: Publish the JAR
+      env:
+        GH_TOKEN: ${{ github.token }}
+        NAME: ${{ github.event.repository.name }}
+      run: |
+        last=$(git describe --tags --abbrev=0 --match 'v*' 2>/dev/null || true)
+        if [ -n "$last" ] && git diff --quiet "$last" HEAD -- src pom.xml; then
+          echo "The plugin is the same as in $last, so there is nothing to release."
+          exit 0
+        fi
+
+        jar=$(ls jar/*.jar)
+        version=$(basename "$jar" .jar)
+        version=${version#"$NAME-"}
+        tag="v$version"
+        title="$NAME $version"
+        if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
+          tag="$tag-build.$GITHUB_RUN_NUMBER"
+          title="$title build $GITHUB_RUN_NUMBER"
+        fi
+
+        {
+          echo "Download \`$(basename "$jar")\` below, put it in \`plugins/\` and restart the server."
+          if [ -n "$last" ]; then
+            printf '\n**Changes since %s**\n\n' "$last"
+            git log --format='- %s' "$last..HEAD" -- src pom.xml
+          fi
+        } > notes.md
+        gh release create "$tag" "$jar" --target "$GITHUB_SHA" --title "$title" --notes-file notes.md --latest

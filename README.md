@@ -48,7 +48,7 @@ game's own dialogs.
 
 ## Installation
 
-1. Download `Interlude-1.0.0.jar` from [BuiltByBit](https://builtbybit.com/resources/interlude-custom-own-screen.149757/) or [SpigotMC](https://www.spigotmc.org/resources/put-your-own-menu-on-the-pause-screen-interlude-for-minecraft-servers-paper-folia.142093/), put it in `plugins/` and start the server.
+1. Download `Interlude-1.0.0.jar` from [BuiltByBit](https://builtbybit.com/resources/interlude-custom-own-screen.149757/), [SpigotMC](https://www.spigotmc.org/resources/put-your-own-menu-on-the-pause-screen-interlude-for-minecraft-servers-paper-folia.142093/) or [GitHub](https://github.com/AkilaWasTaken/Interlude/releases/latest), put it in `plugins/` and start the server.
 2. Join and press Esc. The button is there. The Quick Actions key (G) and `/menu` open the same menu.
 3. Edit the files in `plugins/Interlude/menus/` and run `/interlude reload`.
 
