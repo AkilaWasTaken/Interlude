@@ -3,6 +3,8 @@
     <br /><br />
     <p>Your own menus on Minecraft's pause screen, from <a href="https://glacierlabs.dev">GlacierLabs</a>.</p>
     <p>
+        <a href="https://builtbybit.com/resources/interlude-custom-own-screen.149757/"><strong>Download free on BuiltByBit</strong></a>
+        ·
         <a href="https://glacierlabs.dev/docs/interlude/introduction"><strong>Documentation</strong></a>
         ·
         <a href="https://glacierlabs.dev"><strong>glacierlabs.dev</strong></a>
@@ -44,7 +46,7 @@ game's own dialogs.
 
 ## Installation
 
-1. Put `Interlude-1.0.0.jar` in `plugins/` and start the server.
+1. Download `Interlude-1.0.0.jar` from [BuiltByBit](https://builtbybit.com/resources/interlude-custom-own-screen.149757/), put it in `plugins/` and start the server.
 2. Join and press Esc. The button is there. The Quick Actions key (G) and `/menu` open the same menu.
 3. Edit the files in `plugins/Interlude/menus/` and run `/interlude reload`.
 
